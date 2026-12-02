@@ -3,7 +3,6 @@
 Prédiction des exacerbations de l'asthme dans l'année suivant le début du traitement,
 puis génération de données synthétiques préservant la confidentialité des patients.
 
-Auteure : **Nedah ASAS**
 
 Données : 14 575 patients asthmatiques (`trainDataDC2.csv.gz`, non inclus, voir
 [`data/README.md`](data/README.md)). Cible : `post_index_exacerbations365`, le nombre
