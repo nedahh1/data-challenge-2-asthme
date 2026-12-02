@@ -81,15 +81,12 @@ Méthode « avatars » :
 
 Sortie : `syntheticDataDC2_optimized.csv`.
 
-## Reproduire
+## Consulter les notebooks
 
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-```
+Les notebooks sont enregistrés avec leurs résultats : les tableaux, les graphiques et les scores
+s'affichent directement sur GitHub, sans rien exécuter.
 
-Place `trainDataDC2.csv.gz` à la racine du dépôt, puis :
-
-```bash
-jupyter notebook
-```
+Les données du Data Challenge ne sont pas partagées dans ce dépôt (voir
+[`data/README.md`](data/README.md)), donc les notebooks ne peuvent pas être réexécutés tels quels.
+Ils ont été exécutés sur Google Colab. Les bibliothèques utilisées sont listées dans
+[`requirements.txt`](requirements.txt).
